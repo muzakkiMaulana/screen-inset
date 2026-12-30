@@ -1,6 +1,6 @@
 # ScreenInset
 
-Aplikasi macOS gratis berbasis Rust untuk memakai area yang sehat di sisi kanan panel MacBook. App membuat layar virtual sebagai layar utama, lalu menampilkannya pada lapisan yang memenuhi panel bawaan. Menu bar, Dock, dan jendela ikut tampil di area yang sehat.
+ScreenInset adalah utilitas tampilan macOS berbasis Rust untuk membuat layar virtual dengan resolusi HiDPI kustom dan margin desktop yang dapat diatur. Layar virtual menjadi layar utama, lalu seluruh desktop, termasuk menu bar, Dock, dan jendela, ditampilkan di area yang dipilih pada layar bawaan.
 
 ## Build lokal
 
