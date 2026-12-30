@@ -12,6 +12,17 @@ ScreenInset adalah utilitas tampilan macOS berbasis Rust untuk membuat layar vir
 
 Build ini memakai tanda tangan ad hoc. Jika macOS memblokir pembukaan pertama, lihat [panduan Apple](https://support.apple.com/en-sg/guide/mac-help/mchleab3a043/mac).
 
+## Fitur dan pratinjau
+
+- **Seluruh desktop di area pilihan.** Layar virtual menjadi layar utama, lalu menu bar, Dock, dan jendela ditampilkan di sebelah kanan margin.
+- **Margin kiri yang bisa diatur.** Masukkan ukuran dalam poin atau perkiraan sentimeter dan lihat pratinjaunya sebelum mengaktifkan.
+- **Resolusi otomatis atau kustom.** Pakai tinggi penuh panel atau tentukan lebar dan tinggi sendiri. Kedua mode mendukung HiDPI.
+- **Kontrol dari menu bar.** Hentikan sesi untuk kembali ke tampilan bawaan. ScreenInset mencoba memulihkan sesi aktif setelah Mac bangun atau dibuka kuncinya.
+
+<img src="docs/screen-inset-settings.png" width="540" alt="Jendela ScreenInset dengan pengaturan margin kiri, resolusi HiDPI, dan pratinjau area desktop di sebelah kanan margin.">
+
+*Di pratinjau, bidang biru menunjukkan area desktop dan strip hitam menunjukkan margin kiri.*
+
 ## Build lokal
 
 Butuh macOS, Rust 1.82 atau lebih baru, dan Xcode Command Line Tools dengan SDK yang menyediakan ScreenCaptureKit. Cargo tidak mengunduh dependensi proyek ini. App dibangun untuk arsitektur Mac yang menjalankan perintah.
